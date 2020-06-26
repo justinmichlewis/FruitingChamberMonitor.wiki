@@ -13,6 +13,7 @@ This project monitors the health of a mushroom fruiting chamber and allows for a
 * Raspbian OS
 ### Hardware
 * Raspberry Pi 3
+* Raspberry Pi Camera Module V2
 * DHTT22 Temperature and Humidity Sensor
 * 120mm Computer Case Fans
 * 1K Oham Resistor
