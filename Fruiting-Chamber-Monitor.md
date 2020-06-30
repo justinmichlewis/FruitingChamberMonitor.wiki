@@ -1,5 +1,5 @@
 ## Summary
-This project monitors the health of a fruiting chamber and allows for automated exhaust of carbon build up at predefined times.
+This project monitors the health (Temp, Humidity, CO2) of a fruiting chamber and allows for automated exhaust of carbon build up at predefined times as well as video streaming inside the chamber.
 
 [Youtube Demo Video](https://www.youtube.com/watch?v=lIYo7EaiHag&lc=Ugzhuy4I1D_ymD09JGF4AaABAg)
 
@@ -24,4 +24,6 @@ Not shown in video is 1) Video Live Stream 2) CO2 Sensor
 * 2N2222 Transistor 
 
 ### Shitty Hardware Schematic
-![schematic](https://imgur.com/k0ZcbNF)
+![schematic](https://i.imgur.com/k0ZcbNF.jpg)
+
+[https://i.imgur.com/Fza89Np.png](fruitingchamber)
