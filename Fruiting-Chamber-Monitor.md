@@ -1,5 +1,5 @@
 ## Summary
-This project monitors the health of a mushroom fruiting chamber and allows for automated exhaust of carbon build up at predefined times.
+This project monitors the health of a fruiting chamber and allows for automated exhaust of carbon build up at predefined times.
 
 [Youtube Demo Video](https://www.youtube.com/watch?v=lIYo7EaiHag&lc=Ugzhuy4I1D_ymD09JGF4AaABAg)
 
