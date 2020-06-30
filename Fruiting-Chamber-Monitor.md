@@ -12,12 +12,13 @@ Not shown in video is 1) Video Live Stream 2) CO2 Sensor
 * react-guage-chart
 ### Server
 * Node.js / Express (REST API)
-* Python (FAN CONTROLLER)
+* Python (FAN CONTROLLER, VIDEO STREAM, CO2 SENSOR)
 * Raspbian OS
 ### Hardware
 * Raspberry Pi 3
 * Raspberry Pi Camera Module V2
 * DHTT22 Temperature and Humidity Sensor
+* Adafruit CCS811 Air Quality Sensor
 * 120mm Computer Case Fans
 * 1K Oham Resistor
 * 2N2222 Transistor 
