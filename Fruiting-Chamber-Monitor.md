@@ -1,5 +1,5 @@
 ## Summary
-This project monitors the health (Temp, Humidity, CO2) of a fruiting chamber and allows for automated exhaust of carbon build up at predefined times as well as video streaming inside the chamber.
+This project monitors the health (Temp, Humidity, CO2) of a fruiting chamber and allows for automated exhaust of carbon build up and predefined exhaust times as well as video streaming inside the chamber.
 
 [Youtube Demo Video](https://www.youtube.com/watch?v=lIYo7EaiHag&lc=Ugzhuy4I1D_ymD09JGF4AaABAg)
 
