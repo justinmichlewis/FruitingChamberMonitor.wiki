@@ -29,4 +29,4 @@ Not shown in video is 1) Video Live Stream 2) CO2 Sensor
 ### Shitty Hardware Schematic
 ![schematic](https://i.imgur.com/k0ZcbNF.jpg)
 
-[https://i.imgur.com/Fza89Np.png](fruitingchamber)
+![fruitchamber](https://i.imgur.com/Fza89Np.png)
