@@ -22,3 +22,6 @@ Not shown in video is 1) Video Live Stream 2) CO2 Sensor
 * 120mm Computer Case Fans
 * 1K Oham Resistor
 * 2N2222 Transistor 
+
+### Shitty Hardware Schematic
+![schematic](https://imgur.com/k0ZcbNF)
