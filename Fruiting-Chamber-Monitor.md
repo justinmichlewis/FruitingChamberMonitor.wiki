@@ -11,8 +11,7 @@ Not shown in video is 1) Video Live Stream 2) CO2 Sensor
 ## Tech Stack
 ### Client
 * React
-* Axios
-* react-guage-chart
+
 ### Server
 * Node.js / Express (REST API)
 * Python (FAN CONTROLLER, VIDEO STREAM, CO2 SENSOR)
