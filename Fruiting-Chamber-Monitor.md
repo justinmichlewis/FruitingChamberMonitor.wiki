@@ -26,6 +26,6 @@ This project monitors the health (Temp, Humidity, CO2) of a fruiting chamber and
 ### Shitty Hardware Schematic
 ![schematic](https://i.imgur.com/k0ZcbNF.jpg)
 
-![IMG1](https://imgur.com/xgm1Dy5)
+![IMG1](https://imgur.com/xgm1Dy5.jpg)
 
-![IMG2](https://imgur.com/pcnusAy)
+![IMG2](https://imgur.com/pcnusAy.jpg)
